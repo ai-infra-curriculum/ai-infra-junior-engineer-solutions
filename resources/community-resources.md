@@ -33,7 +33,7 @@ A curated guide to online communities, meetups, conferences, open-source project
 - **Size**: 15,000+ members
 - **Best For**: MLOps best practices, tool discussions, job opportunities
 - **Key Channels**: #general, #mlflow, #kubeflow, #ask-anything
-- **Join**: https://go.mlops.community/slack
+- **Join**: http://web.archive.org/web/20261004135420/https://go.mlops.community/slack
 - **Why Valuable**: Active discussions on production ML systems
 
 #### DevOps Chat
