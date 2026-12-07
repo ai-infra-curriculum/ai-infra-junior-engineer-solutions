@@ -777,7 +777,7 @@ systemd-analyze blame
 
 ## Resources
 
-- [systemd Documentation](https://www.freedesktop.org/software/systemd/man/)
+- [systemd Documentation](https://www.freedesktop.org/software/systemd/man/latest/)
 - [Cron Guide](https://crontab.guru/)
 - [Linux System Administration](https://www.tldp.org/LDP/sag/html/index.html)
 - [Package Management](https://www.debian.org/doc/manuals/debian-reference/ch02.html)
@@ -1540,7 +1540,7 @@ nohup ./manage_services.sh monitor &
 ## Additional Resources
 
 ### Documentation
-- [systemd Documentation](https://www.freedesktop.org/software/systemd/man/)
+- [systemd Documentation](https://www.freedesktop.org/software/systemd/man/latest/)
 - [Cron Guide](https://crontab.guru/)
 - [Bash Scripting Guide](https://www.gnu.org/software/bash/manual/)
 
