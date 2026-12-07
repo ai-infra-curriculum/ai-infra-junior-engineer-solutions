@@ -766,7 +766,7 @@ sudo logrotate -d /etc/logrotate.d/ml-api
 
 ## Resources
 
-- [systemd Manual](https://www.freedesktop.org/software/systemd/man/)
+- [systemd Manual](https://www.freedesktop.org/software/systemd/man/latest/)
 - [Linux System Administration](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_basic_system_settings/)
 - [Security Hardening Guide](https://www.cisecurity.org/cis-benchmarks/)
 - [Backup Best Practices](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/)
