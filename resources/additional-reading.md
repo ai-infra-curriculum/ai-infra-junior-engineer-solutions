@@ -350,7 +350,7 @@ A comprehensive collection of books, articles, courses, and documentation to sup
 - **Difficulty**: Beginner to Intermediate
 - **Time to Complete**: 30-40 hours
 - **Why Valuable**: Linux Foundation's official course for developers.
-- **Link**: https://www.edx.org/course/introduction-to-linux
+- **Link**: http://web.archive.org/web/20230801233402/https://www.edx.org/course/introduction-to-linux/
 
 #### "The Linux Basics Course: Beginner to Sysadmin" - Udemy
 - **Cost**: Paid (~$20-100, frequent sales)
@@ -610,7 +610,7 @@ A comprehensive collection of books, articles, courses, and documentation to sup
 - **Difficulty**: Beginner to Intermediate
 - **Time to Complete**: 12-15 hours
 - **Why Valuable**: Developer-focused Docker training.
-- **Link**: https://www.pluralsight.com/paths/docker
+- **Link**: http://web.archive.org/web/20171006232934/https://www.pluralsight.com/paths/docker
 
 #### "Docker Essentials" - Linux Academy (now A Cloud Guru)
 - **Cost**: Paid (subscription ~$35/month)
@@ -737,7 +737,7 @@ A comprehensive collection of books, articles, courses, and documentation to sup
 - **Difficulty**: Intermediate
 - **Time to Complete**: 40-50 hours
 - **Why Valuable**: Official Linux Foundation Kubernetes course.
-- **Link**: https://www.edx.org/course/introduction-to-kubernetes
+- **Link**: http://web.archive.org/web/20230531022934/https://www.edx.org/course/introduction-to-kubernetes
 
 #### "Kubernetes Certified Application Developer (CKAD)" - Udemy
 - **Cost**: Paid (~$20-100, frequent sales)
@@ -751,7 +751,7 @@ A comprehensive collection of books, articles, courses, and documentation to sup
 - **Difficulty**: Beginner
 - **Time to Complete**: 5-6 hours
 - **Why Valuable**: Gentle introduction to Kubernetes concepts.
-- **Link**: https://www.pluralsight.com/courses/getting-started-kubernetes
+- **Link**: http://web.archive.org/web/20250823185541/https://www.pluralsight.com/courses/getting-started-kubernetes
 
 #### "Kubernetes Deep Dive" - A Cloud Guru
 - **Cost**: Paid (subscription ~$35/month)
