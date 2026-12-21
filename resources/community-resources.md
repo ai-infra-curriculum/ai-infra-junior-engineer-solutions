@@ -753,7 +753,7 @@ Most technical communities follow similar principles:
 - **RemoteOK**: https://remoteok.io/
 - **LinkedIn Jobs**: https://www.linkedin.com/jobs/
 - **Hired**: https://hired.com/
-- **AngelList**: https://angel.co/jobs
+- **AngelList**: http://web.archive.org/web/20230321003927/https://angel.co/jobs
 - **MLOps Jobs**: https://mlops.jobs/
 
 ### Interview Prep
